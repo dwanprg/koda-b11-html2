@@ -4,3 +4,5 @@
 2. Menggunakan tag table beserta anggotanya
 3. Tanpa menggunakan css
 4. Tanpa menggunakan attribute style
+
+![Tampilan Chessboard](./images/chessboard.png)
