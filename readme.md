@@ -5,4 +5,6 @@
 3. Tanpa menggunakan css
 4. Tanpa menggunakan attribute style
 
+### Hasil Checssboard
+
 ![Tampilan Chessboard](./images/chessboard.png)
